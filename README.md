@@ -3,7 +3,7 @@
 
 
 
-#### Live demo: https://optimus-solver.com/
+#### Live demo: https://web.stanford.edu/~udell/optimus-solver
 
 
 This repository contains the official implementation for :

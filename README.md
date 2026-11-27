@@ -14,7 +14,7 @@ This repository contains the official implementation for the following three pap
 
 
 
-#### Live demo: https://optimus-solver.com/
+#### Live demo: https://web.stanford.edu/~udell/optimus-solver
 
 ## NLP4LP Dataset
 
